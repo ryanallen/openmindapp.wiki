@@ -1,9 +1,28 @@
-# Version α.07.13
+# Version α.08.01.17
+
+## NEW
+* Added a general meditation introduction based on user feedback.
+* Added the insight meditation added titled "Insight Ends Stress"
+* Added the Words of the Buddha section and meditation with the 5 Remembrances.
+* Added body scan instructions in the 10 and 20 minute insight, calming, and words of the Buddha meditations.
+* Added the ability for users to opt-in to app updates in their email.
+
+## IMPROVEMENTS
+* CSS is now [compressed](https://stackoverflow.com/questions/8980398/sass-watch-with-automatic-minify) for faster page speeds.
+* Adjusted timings for the body scan section.
+
+FIXES
+* Back navigation now uses relative urls instead of the javascript back function to allow deep linking without breaking wayfinding.
+
+## OPERATIONS
+* App moved off github and onto a [digital ocean droplet](http://www.digitalocean.com/?refcode=3376bff49a1e).
+
+# Version α.07.13.17
 
 ## NEW
 * Mindfulness meditations from Diana Winston are now available, six in total!
 
-# Version α.07.07
+# Version α.07.07.17
 
 ## IMPROVEMENTS
 * Find the app easier at our new URL: [openmindapp.org](http://openmindapp.org)

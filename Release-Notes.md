@@ -11,7 +11,7 @@
 * CSS is now [compressed](https://stackoverflow.com/questions/8980398/sass-watch-with-automatic-minify) for faster page speeds.
 * Adjusted timings for the body scan section.
 
-FIXES
+## FIXES
 * Back navigation now uses relative urls instead of the javascript back function to allow deep linking without breaking wayfinding.
 
 ## OPERATIONS

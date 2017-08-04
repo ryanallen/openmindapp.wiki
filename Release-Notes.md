@@ -4,7 +4,6 @@
 * Added the insight meditation added titled "Insight Ends Stress"
 * Added the Words of the Buddha section and meditation with the 5 Remembrances.
 * Added body scan instructions in the 10 and 20 minute insight, calming, and words of the Buddha meditations.
-* Added the ability for users to opt-in to app updates in their email.
 ## IMPROVEMENTS
 * CSS is now [compressed](https://stackoverflow.com/questions/8980398/sass-watch-with-automatic-minify) for faster page speeds.
 * Adjusted timings for the body scan section.

@@ -3,7 +3,7 @@
 
 ## IMPROVEMENTS
 * Friendlier voice recorded for all insight and calming meditations.
-* Better body scan implemented in all insight and calming meditations over 5 minutes in length.
+* Better body scan implemented in all the 10 and 20 minute insight and calming meditations.
 * Access the app securely now through https
 
 ## OPERATIONS

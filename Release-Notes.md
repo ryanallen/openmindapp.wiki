@@ -1,3 +1,16 @@
+# Version α.
+## NEW
+
+## IMPROVEMENTS
+* Friendlier voice recorded for all insight and calming meditations.
+* Better body scan implemented in all insight and calming meditations over 5 minutes in length.
+* Access the app securely now through https
+
+## OPERATIONS
+* Moved app to Google Firebase
+
+---
+
 # Version α.08.01.17
 ## NEW
 * Added a general meditation introduction based on user feedback.

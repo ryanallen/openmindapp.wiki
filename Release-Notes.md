@@ -1,17 +1,17 @@
-# Version α.
-## NEW
+# Version α.17.08.18
 
 ## IMPROVEMENTS
+* Increased performance by converting the app to AMP (test in progress for actual gains)
 * Friendlier voice recorded for all insight and calming meditations.
 * Better body scan implemented in all the 10 and 20 minute insight and calming meditations.
-* Access the app securely now through https
+* Securely access the app now through https
 
 ## OPERATIONS
 * Moved app to Google Firebase
 
 ---
 
-# Version α.08.01.17
+# Version α.17.08.01
 ## NEW
 * Added a general meditation introduction based on user feedback.
 * Added the insight meditation added titled "Insight Ends Stress"
@@ -27,13 +27,13 @@
 
 ---
 
-# Version α.07.13.17
+# Version α.17.07.13
 ## NEW
 * Mindfulness meditations from Diana Winston are now available, six in total!
 
 ---
 
-# Version α.07.07.17
+# Version α.17.07.07
 ## IMPROVEMENTS
 * Find the app easier at our new URL: [openmindapp.org](http://openmindapp.org)
 * Easily identify the start and end of the practice with the sound of the bell. (most requested feature so far)

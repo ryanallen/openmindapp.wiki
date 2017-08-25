@@ -1,3 +1,8 @@
+# Version a.17.08.25
+
+## IMPROVEMENTS
+* Fixed [5 Things to Think About Often](https://openmindapp.org/meditations/sutras__5-things--20-minutes.html)'s 20m meditation that had a voice line duplicated in its sequence in Adobe Premiere Pro.
+
 # Version α.17.08.18
 
 ## IMPROVEMENTS

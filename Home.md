@@ -1,1 +1,7 @@
-Welcome to the mind wiki!
+# Tech Dependencies
+* node
+* npm
+* ruby sass
+* gulp
+* firebase cli
+# Styles

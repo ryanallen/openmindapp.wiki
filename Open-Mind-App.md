@@ -1,6 +1,6 @@
 # Tech Dependencies
-node
-npm
-ruby sass
-gulp
-firebase cli
+* node
+* npm
+* ruby sass
+* gulp
+* firebase cli

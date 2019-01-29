@@ -13,3 +13,6 @@ Run [Sass watch](http://sass-lang.com/documentation/file.SASS_REFERENCE.html) by
 
 ## Check [caniuse](https://caniuse.com/) and autoprefix for the last 2 browser versions
 In terminal type `gulp` in the mind folder, this runs gulp-autoprefixer every time a change to the is detected.
+
+## How things should look
+![Terminals running ](https://i.imgur.com/mN67I1Y.png)

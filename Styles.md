@@ -12,4 +12,4 @@ Run [Sass watch](http://sass-lang.com/documentation/file.SASS_REFERENCE.html) by
 `sass --watch mind.scss:mind.css`
 
 ## Check [caniuse](https://caniuse.com/) and autoprefix for the last 2 browser versions
-In terminal type gulp in the mind folder, this runs gulp-autoprefixer every time a change to the is detected.
+In terminal type `gulp` in the mind folder, this runs gulp-autoprefixer every time a change to the is detected.

@@ -4,4 +4,4 @@
 * ruby sass
 * gulp
 * firebase cli
-# Styles
+# [Styles](https://github.com/ryanallen/mind/wiki/Styles)

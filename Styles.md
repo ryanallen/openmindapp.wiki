@@ -3,4 +3,3 @@
 * npm
 * ruby sass
 * gulp
-* firebase cli
